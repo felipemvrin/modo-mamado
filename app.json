@@ -10,7 +10,7 @@
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.felipemarin.modomamado",
-      "buildNumber": "29",
+      "buildNumber": "31",
       "config": {
         "usesNonExemptEncryption": false
       }
